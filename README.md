@@ -6,10 +6,11 @@
 
 <h3>Learning. Building. Improving.</h3>
 
-<p align="center">
-    <a href="https://poojasri48.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-0B1F4D?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+<p align="center"> 
+<a href="https://poojasri48.github.io/portfolio/">
+   <img src="./assets/portfolio-banner.svg"
+       width="100%"
+       alt="Portfolio Banner"/>
 </p>
 
        width="100%"
