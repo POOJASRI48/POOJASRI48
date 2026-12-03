@@ -12,9 +12,6 @@
        width="100%"
        alt="Portfolio Banner"/>
 </p>
-
-       width="100%"
-       alt="Portfolio Banner"/>
 </p>
   </a>
 </p>
